@@ -74,11 +74,11 @@ body {
 
 .product-image {
     height: 120px;
-    background-color: #DCFCE7;
+    background-color: #edf4ef;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #DCFCE7;
+    color: hsl(0, 0%, 100%);
     font-size: 50px;
 }
 
@@ -93,6 +93,37 @@ body {
     background-color: #16A34A;
     color: white;
 }
+.order-card {
+    border-radius: 15px;
+}
+
+.order-items {
+    min-height: 200px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.total-price {
+    color:#16A34A;
+}
+
+.btn-place-order {
+    background-color: #16A34A;
+    color: white;
+    padding: 13px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+}
+
+.btn-place-order:hover {
+    background-color: #16A34A;
+    color: white;
+}
+.ordersummary{
+    position: sticky;
+    top: 150px;
+    align-self: start;
+ }
 
 @media (max-width: 991px) {
 
