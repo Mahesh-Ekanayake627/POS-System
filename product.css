@@ -1,0 +1,131 @@
+body {
+    background-color: #F0FDF4;
+    font-family: Arial, sans-serif;
+    color: #14532D;
+}
+.sidebar{
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    background-color:#14532D;
+    min-height: 100vh;
+    color: white;
+}
+.brand{
+    color: #86EFAC;
+    font-weight: bold;
+}
+.menu-label {
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.sidebar .nav-link { 
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    display: block;
+    text-decoration: none;
+}
+
+.sidebar .nav-link i {
+    margin-right: 10px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: #16A34A;
+}
+.main-content {
+    min-height: 100vh;
+}
+
+.category-btn {
+    background-color: #DCFCE7;
+    color: #475569;
+    border-radius: 8px;
+    padding: 10px 18px;
+}
+.category-btn:hover,
+.category-btn.active {
+    background-color: #16A34A;
+    color: white;
+}
+.product-card {
+    border: 1px solid #DCFCE7;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.product-image {
+    height: 120px;
+    background-color: #edf4ef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: hsl(0, 0%, 100%);
+    font-size: 50px;
+}
+
+.btn-add {
+    background-color: #DCFCE7;
+    color: #16A34A;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-add:hover {
+    background-color: #16A34A;
+    color: white;
+}
+.order-card {
+    border-radius: 15px;
+}
+
+.order-items {
+    min-height: 200px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.total-price {
+    color:#16A34A;
+}
+
+.btn-place-order {
+    background-color: #16A34A;
+    color: white;
+    padding: 13px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+}
+
+.btn-place-order:hover {
+    background-color: #16A34A;
+    color: white;
+}
+.ordersummary{
+    position: sticky;
+    top: 150px;
+    align-self: start;
+ }
+
+@media (max-width: 991px) {
+
+    .sidebar {
+        min-height: auto;
+    }
+
+    .main-content {
+        min-height: auto;
+    }
+
+}
