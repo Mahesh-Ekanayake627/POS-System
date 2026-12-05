@@ -87,3 +87,64 @@ function removeOrderItem(index) {
     addToOrderDisplay();
 }
 addToOrderDisplay();
+
+// Add customer to table
+let customerArray = [];
+
+function addCustomer() {
+
+    // Get Customer Details
+    let customerName = document.getElementById("customerName").value;
+    let customerPhone = document.getElementById("customerPhone").value;
+    let customerEmail = document.getElementById("customerEmail").value;
+
+    // Add Customer Object to Array
+    customerArray.push({
+        name: customerName,
+        phone: customerPhone,
+        email: customerEmail
+    });
+
+    // Get Table Body
+    let tableBody = document.getElementById("customerTableBody");
+
+    // Get New Customer Number
+    let customerNumber = tableBody.rows.length + 1;
+
+    // Add Customer to Table
+    tableBody.innerHTML += `
+        <tr>
+            <td>${String(customerNumber).padStart(2, "0")}</td>
+
+            <td>
+                <div class="customer-info">
+                    <span>${customerName}</span>
+                </div>
+            </td>
+
+            <td>${customerPhone}</td>
+
+            <td>${customerEmail}</td>
+
+            <td>
+                <button class="btn btn-edit">
+                    <i class="bi bi-pencil-square"></i>
+                </button>
+
+                <button class="btn btn-delete">
+                    <i class="bi bi-trash"></i>
+                </button>
+            </td>
+        </tr>
+    `;
+
+    // Clear Form
+    document.getElementById("customerForm").reset();
+
+    // Close Modal
+    let modalElement = document.getElementById("addCustomerModal");
+    let modal = bootstrap.Modal.getInstance(modalElement);
+
+    modal.hide();
+
+}
