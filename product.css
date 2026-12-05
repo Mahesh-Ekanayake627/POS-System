@@ -127,7 +127,7 @@ body {
 }
 .ordersummary{
     position: sticky;
-    top: 150px;
+    top: 90px;
     align-self: start;
  }
 
