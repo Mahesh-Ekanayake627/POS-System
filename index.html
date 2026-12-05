@@ -1,245 +1,146 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>My POS System</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="Style.css">
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrillMaster POS Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
 
+</head>
 <body>
     <div class="container-fluid">
         <div class="row">
-            <aside class="col-lg-2 sidebar slidebar2 p-3">
-                <h4 class="brand mb-4">
+            <aside class="col-lg-2 sidebar">
+                <div class="brand">
                     <i class="bi bi-fire"></i>
-                    GrillMaster
-                </h4>
-                <p class="menu-label">MENU</p>
-                <a href="#" class="nav-link active">
-                    <i class="bi bi-cart3"></i>
-                    New Order
-                </a>
-                <a href="#" class="nav-link">
-                    <i class="bi bi-box-seam"></i>
-                    Products
-                </a>
-
-                <a href="#" class="nav-link">
-                    <i class="bi bi-people"></i>
-                    Customers
-                </a>
-
-                <a href="#" class="nav-link">
-                    <i class="bi bi-receipt"></i>
-                    Orders
-                </a>
+                    <h4>GrillMaster</h4>
+                    <p>POS System</p>
+                </div>
+                <nav class="sidebar-menu">
+                    <a href="#" class="nav-link active">
+                        <i class="bi bi-cart3"></i>
+                        <span>New Order</span>
+                    </a>
+                    <a href="#" class="nav-link">
+                        <i class="bi bi-box-seam"></i>
+                        <span>Products</span>
+                    </a>
+                    <a href="#" class="nav-link">
+                        <i class="bi bi-people"></i>
+                        <span>Customers</span>
+                    </a>
+                    <a href="#" class="nav-link">
+                        <i class="bi bi-receipt"></i>
+                        <span>Orders</span>
+                    </a>
+                </nav>
+                <div class="sidebar-bottom">
+                    <a href="#" class="nav-link">
+                        <i class="bi bi-gear"></i>
+                        <span>Settings</span>
+                    </a>
+                    <a href="#" class="nav-link">
+                        <i class="bi bi-box-arrow-right"></i>
+                        <span>Logout</span>
+                    </a>
+                </div>
             </aside>
-            <div class="col-lg-10 main-content p-3p-md-4">
-                <header class="d-flex justify-content-between align-items-center mb-4">
+
+            <main class="col-lg-10 main-content">
+                <header class="main-header">
                     <div>
-                        <h3 class="fw-bold mb-1">New Order </h3>
-                        <p class="text-muted mb-0"> Create a new customer order</p>
+                        <h2>Dashboard</h2>
+                        <p>Welcome back, Admin!</p>
                     </div>
-                    <div class="text-center">
-                        <div>
-                            <i class="bi bi-calendar3"></i>
-                            <span id="currentDate"></span>
+
+                    <div class="header-right">
+                        
+                        <div class="admin-profile">
+                            <i class="bi bi-person-circle"></i>
+                            <span>Admin</span>
+                            <i class="bi bi-chevron-down"></i>
                         </div>
-                        <div>
-                            <i class="bi bi-clock"></i>
-                            <span id="currentTime"></span>
-                        </div>
-                    </div>
-                    <div class="cashier">
-                        <i class="bi bi-person-circle"></i>
-                        Cashier
                     </div>
                 </header>
-                <div class="row g-4">
-                    <section class="col-xl-8">
-                        <div class="card border-0 shadow-sm p-3 p-md-4">
-                            <h5 class="fw-bold mb-3"> Select Products</h5>
-                            <input type="text" class="form-control mb-3" placeholder="Search products...">
-                            <div class="d-flex flex-wrap gap-2 mb-4">
-                                <button class="btn category-btn active">All Items</button>
-                                <button class="btn category-btn">Burgers</button>
-                                <button class="btn category-btn">Fries</button>
-                                <button class="btn category-btn">Drinks</button>
-                            </div>
 
-                            <!-- cards -->
-                            <div class="row g-3">
-                                <div class="col-6 col-md-4">
-                                    <div class="card product-card h-100">
-                                        <div class="product-image">
-                                            <i class="bi bi-egg-fried"></i>
-                                        </div>
-                                        <div class="card-body">
-                                            <h6 class="fw-bold"> Classic Burger</h6>
-                                            <p class="text-muted small">Rs. 850</p>
-                                            <button class="btn btn-add w-100"><i class="bi bi-plus-lg"></i>Add</button>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6 col-md-4">
-                                    <div class="card product-card h-100">
-                                        <div class="product-image">
-                                            <i class="bi bi-egg-fried"></i>
-                                        </div>
-                                        <div class="card-body">
-                                            <h6 class="fw-bold"> Classic Burger</h6>
-                                            <p class="text-muted small">Rs. 850</p>
-                                            <button class="btn btn-add w-100"><i class="bi bi-plus-lg"></i>Add</button>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6 col-md-4">
-                                    <div class="card product-card h-100">
-                                        <div class="product-image">
-                                            <i class="bi bi-egg-fried" ></i>
-                                        </div>
-                                        <div class="card-body">
-                                            <h6 class="fw-bold"> Classic Burger</h6>
-                                            <p class="text-muted small">Rs. 850</p>
-                                            <button class="btn btn-add w-100"><i class="bi bi-plus-lg"></i>Add</button>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6 col-md-4">
-                                    <div class="card product-card h-100">
-                                        <div class="product-image">
-                                            <i class="bi bi-egg-fried"></i>
-                                        </div>
-                                        <div class="card-body">
-                                            <h6 class="fw-bold"> Classic Burger</h6>
-                                            <p class="text-muted small">Rs. 850</p>
-                                            <button class="btn btn-add w-100"><i class="bi bi-plus-lg"></i>Add</button>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6 col-md-4">
-                                    <div class="card product-card h-100">
-                                        <div class="product-image">
-                                            <i class="bi bi-egg-fried"></i>
-                                        </div>
-                                        <div class="card-body">
-                                            <h6 class="fw-bold"> Classic Burger</h6>
-                                            <p class="text-muted small">Rs. 850</p>
-                                            <button class="btn btn-add w-100"><i class="bi bi-plus-lg"></i>Add</button>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6 col-md-4">
-                                    <div class="card product-card h-100">
-                                        <div class="product-image">
-                                            <i class="bi bi-egg-fried"></i>
-                                        </div>
-                                        <div class="card-body">
-                                            <h6 class="fw-bold"> Classic Burger</h6>
-                                            <p class="text-muted small">Rs. 850</p>
-                                            <button class="btn btn-add w-100"><i class="bi bi-plus-lg"></i>Add</button>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6 col-md-4">
-                                    <div class="card product-card h-100">
-                                        <div class="product-image">
-                                            <i class="bi bi-egg-fried"></i>
-                                        </div>
-                                        <div class="card-body">
-                                            <h6 class="fw-bold"> Classic Burger</h6>
-                                            <p class="text-muted small">Rs. 850</p>
-                                            <button class="btn btn-add w-100"><i class="bi bi-plus-lg"></i>Add</button>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6 col-md-4">
-                                    <div class="card product-card h-100">
-                                        <div class="product-image">
-                                            <i class="bi bi-egg-fried"></i>
-                                        </div>
-                                        <div class="card-body">
-                                            <h6 class="fw-bold"> Classic Burger</h6>
-                                            <p class="text-muted small">Rs. 850</p>
-                                            <button class="btn btn-add w-100"><i class="bi bi-plus-lg"></i>Add</button>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6 col-md-4">
-                                    <div class="card product-card h-100">
-                                        <div class="product-image">
-                                            <i class="bi bi-egg-fried"></i>
-                                        </div>
-                                        <div class="card-body">
-                                            <h6 class="fw-bold"> Classic Burger</h6>
-                                            <p class="text-muted small">Rs. 850</p>
-                                            <button class="btn btn-add w-100"><i class="bi bi-plus-lg"></i>Add</button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+                <section class="dashboard-body">
+                    <div class="welcome-section">
+
+                        <div class="welcome-icon">
+                            <i class="bi bi-egg-fried"></i>
                         </div>
-                    </section>
 
-                    <section class="col-xl-4 ordersummary">
-                        <div class="card order-card border-0 shadow-sm p-3 p-md-4">
-                            <div class="d-flex  align-items-center mb-4">
-                                <h5 class="fw-bold mb-0">Order Summary</h5>
-                                <span class="badge text-bg-success">#1001</span></div>
-                            <label class="form-label fw-semibold"> Customer</label>
-                            <select class="form-select mb-4">
-                                <option>Select Customer</option>
-                                <option>Walk-in Customer</option>
-                            </select>
-                            <div class="order-items">
-                                <div class="text-center text-muted py-5">
-                                    <i class="bi bi-cart3 fs-1"></i>
-                                    <p class="mt-2 mb-0">No items added yet</p>
-                                </div>
-                            </div>
-
-                            <div class="total-section mt-3">
-
-                                <div class="d-flex justify-content-between mb-2">
-                                    <span>Subtotal</span>
-                                    <span>Rs. 0.00</span>
-                                </div>
-
-                                <div class="d-flex justify-content-between mb-3">
-                                    <span>Discount</span>
-                                    <span>Rs. 0.00</span>
-                                </div>
-                                <hr>
-                                <div class="d-flex justify-content-between
-                                    align-items-center mb-4">
-
-                                    <h5 class="fw-bold mb-0">Total</h5>
-
-                                    <h4 class="fw-bold total-price mb-0">Rs. 0.00
-                                    </h4>
-                                </div>
-                            </div>
-
-                            <button class="btn btn-place-order w-100">
-                                <i class="bi bi-check-circle"></i>Place Order
-                            </button>
+                        <div class="welcome-text">
+                            <h1>GrillMaster POS System</h1>
+                            <p>Manage your restaurant business easily</p>
                         </div>
-                    </section> 
-                </div>
-            </div>
+
+                    </div>
+
+                    <div class="row g-4 dashboard-cards">
+                        <div class="col-md-6 col-xl-3">
+
+                            <a href="#" class="dashboard-card">
+                                <div class="card-icon">
+                                    <i class="bi bi-cart3"></i>
+                                </div>
+                                <h4>New Order</h4>
+                                <div class="card-arrow">
+                                    <i class="bi bi-chevron-right"></i>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-md-6 col-xl-3">
+                            <a href="#" class="dashboard-card">
+                                <div class="card-icon">
+                                    <i class="bi bi-box-seam"></i>
+                                </div>
+                                <h4>Products</h4>
+                                <div class="card-arrow">
+                                    <i class="bi bi-chevron-right"></i>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-md-6 col-xl-3">
+                            <a href="#" class="dashboard-card">
+                                <div class="card-icon">
+                                    <i class="bi bi-people-fill"></i>
+                                </div>
+                                <h4>Customers</h4>
+                                <div class="card-arrow">
+                                    <i class="bi bi-chevron-right"></i>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-md-6 col-xl-3">
+                            <a href="#" class="dashboard-card">
+                                <div class="card-icon">
+                                    <i class="bi bi-clipboard-check-fill"></i>
+                                </div>
+                                <h4>Orders</h4>
+                                <div class="card-arrow">
+                                    <i class="bi bi-chevron-right"></i>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="bottom-banner">
+                        <i class="bi bi-fork-knife"></i>
+                        <h4>Good Food. Happy Customers!</h4>
+                        <i class="bi bi-burger banner-burger"></i>
+                    </div>
+                </section>
+            </main>
         </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-        crossorigin="anonymous"></script>
-    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-
 </html>
-
-
